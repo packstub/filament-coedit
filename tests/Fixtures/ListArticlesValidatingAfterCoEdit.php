@@ -9,6 +9,8 @@ use Filament\Tables\Table;
 /** beforeFormValidated() chained after coEdit() replaces the merge, which must not pass silently. */
 class ListArticlesValidatingAfterCoEdit extends ListRecords
 {
+    use EditsInAModal;
+
     protected static string $resource = ArticleResource::class;
 
     public function table(Table $table): Table

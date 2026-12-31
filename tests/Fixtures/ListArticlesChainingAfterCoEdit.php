@@ -9,6 +9,8 @@ use Filament\Tables\Table;
 /** before() and after() chained after coEdit(), which used to replace the merge. */
 class ListArticlesChainingAfterCoEdit extends ListRecords
 {
+    use EditsInAModal;
+
     protected static string $resource = ArticleResource::class;
 
     public static int $calls = 0;

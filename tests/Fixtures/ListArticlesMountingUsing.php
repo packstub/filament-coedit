@@ -11,6 +11,8 @@ use Illuminate\Database\Eloquent\Model;
 /** mountUsing() with a `Schema $form` argument, as Filament's docs write it, and an action() set after coEdit(). */
 class ListArticlesMountingUsing extends ListRecords
 {
+    use EditsInAModal;
+
     protected static string $resource = ArticleResource::class;
 
     public function table(Table $table): Table

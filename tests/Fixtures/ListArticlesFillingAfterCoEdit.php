@@ -9,6 +9,8 @@ use Filament\Tables\Table;
 /** afterFormFilled() chained after coEdit(): the fingerprint is gone, which must not pass silently. */
 class ListArticlesFillingAfterCoEdit extends ListRecords
 {
+    use EditsInAModal;
+
     protected static string $resource = ArticleResource::class;
 
     public function table(Table $table): Table
