@@ -73,8 +73,9 @@ jobs:
       matrix:
         php: ["8.3", "8.4", "8.5"]
         laravel: ["12.*", "13.*"]
-        # 4.13.3 and 5.8.3 are the declared floors (the first releases past the MFA advisories PKSA-cnr1-6g7k-bp3d et al.): "4.*" alone resolves to the newest 4.x and never exercises them.
-        filament: ["4.13.3", "4.*", "5.8.3", "5.*"]
+        # 4.13.3 and 5.8.3 are the declared floors, and 4.17.1 and 5.12.1 the oldest releases Composer installs (everything below
+        # carries a Filament advisory, up to PKSA-q7p6-368s-19tg, 2026-11-28): "4.*" alone resolves to the newest 4.x and never exercises them.
+        filament: ["4.17.1", "4.*", "5.12.1", "5.*"]
         include:
           - laravel: "12.*"
             testbench: "10.*"
