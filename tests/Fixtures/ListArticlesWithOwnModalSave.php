@@ -11,6 +11,8 @@ use Illuminate\Database\Eloquent\Model;
 /** Edit actions with their own save, as a closure taking the modal's schema and as a page method. */
 class ListArticlesWithOwnModalSave extends ListRecords
 {
+    use EditsInAModal;
+
     protected static string $resource = ArticleResource::class;
 
     public static ?string $schema = null;
