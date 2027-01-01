@@ -63,6 +63,6 @@ logins to 5 a minute per IP, so wait a minute between runs.
 - A conflict found while the dialog's own submit is saving (`$coeditResolving`) refills the mounted dialog and
   throws `Halt`: Filament unmounts an action that "replaced" itself with the same name.
 - Rooms include `getConnection()->getDatabaseName()` (database-per-tenant apps); `PresenceStore::resolveRoomUsing()`.
-- Filament floor is 4.13.3 / 5.8.3; Composer installs nothing below 4.17.1 / 5.12.1 any more (Filament's
-  advisories of 2026-11-28), so CI runs 4.17.1, 4.*, 5.12.1 and 5.*.
+- Filament floor is 4.17.1 / 5.12.1: everything below carries a Filament advisory (2026-11-28) and Composer
+  no longer installs it. CI runs 4.17.1, 4.*, 5.12.1 and 5.*.
 - Every change needs a test; `CHANGELOG.md` stays current: a short section written for people (an optional lead sentence, one-line bullets, breaking changes as `**Upgrading:**` steps, security fixes said as such, no API listings); the release appends GitHub's list of merged pull requests. Strings in `resources/lang/{en,ro,ru,de}`.

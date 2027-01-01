@@ -29,8 +29,8 @@ Co-Edit merges instead, the way git merges two branches. Everyone keeps editing.
 
 | Plugin | Filament | Laravel | PHP |
 | --- | --- | --- | --- |
-| 1.x | 4.13.3+, 5.8.3+ | 12.x, 13.x | 8.3+ |
+| 1.x | 4.17.1+, 5.12.1+ | 12.x, 13.x | 8.3+ |
 
-These minimum versions are the first Filament releases past the multi-factor authentication advisories, which cover versions up to 4.13.2 and 5.8.2. CI runs the test suite on both minimums and on the latest 4.x and 5.x.
+These minimum versions are the first Filament releases without a security advisory. CI runs the test suite on both minimums and on the latest 4.x and 5.x.
 
 Next: [Installation](installation.md).

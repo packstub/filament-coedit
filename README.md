@@ -34,9 +34,9 @@ In Filament, the last save wins: when two people have a record open, the second 
 
 | Plugin | Filament | Laravel | PHP |
 | --- | --- | --- | --- |
-| 1.x | 4.13.3+, 5.8.3+ | 12.x, 13.x | 8.3+ |
+| 1.x | 4.17.1+, 5.12.1+ | 12.x, 13.x | 8.3+ |
 
-These minimums are the first Filament releases with the fixes for the multi-factor authentication advisories published for versions up to 4.13.2 and 5.8.2. The suite runs on both minimums and on the latest 4.x and 5.x.
+These minimums are the first Filament releases without a security advisory. The suite runs on both minimums and on the latest 4.x and 5.x.
 
 ## Installation
 
